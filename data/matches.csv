@@ -50270,7 +50270,13 @@ match_id,event_id,event_name,event_type,season,date,round,p1,p2,s1,s2,frames_to_
 10545237,2774,UK Championship Qualifiers,Qualifying,2026,2026-11-26,4,1108,101,6,4,6,0
 10545238,2774,UK Championship Qualifiers,Qualifying,2026,2026-11-26,4,2754,2,2,6,6,0
 10545239,2774,UK Championship Qualifiers,Qualifying,2026,2026-11-26,4,32,906,4,6,6,0
-10547494,2561,UK Championship,Ranking,2026,2026-11-28,7,17,47,6,2,6,0
-10547495,2561,UK Championship,Ranking,2026,2026-11-28,7,1981,906,6,5,6,0
-10547496,2561,UK Championship,Ranking,2026,2026-11-28,7,1,2,6,5,6,0
-10547497,2561,UK Championship,Ranking,2026,2026-11-28,7,39,1417,6,3,6,0
+10548512,2561,UK Championship,Ranking,2026,2026-11-28,7,17,47,6,2,6,0
+10548513,2561,UK Championship,Ranking,2026,2026-11-28,7,1981,906,6,5,6,0
+10548514,2561,UK Championship,Ranking,2026,2026-11-28,7,1,2,6,5,6,0
+10548515,2561,UK Championship,Ranking,2026,2026-11-28,7,39,1417,6,3,6,0
+10548516,2561,UK Championship,Ranking,2026,2026-11-29,7,12,666,6,3,6,0
+10548518,2561,UK Championship,Ranking,2026,2026-11-29,7,5,85,6,4,6,0
+10548519,2561,UK Championship,Ranking,2026,2026-11-29,7,154,45,6,4,6,0
+10548517,2561,UK Championship,Ranking,2026,2026-11-30,7,1044,1038,5,6,6,0
+10548526,2561,UK Championship,Ranking,2026,2026-11-30,7,158,224,5,6,6,0
+10548527,2561,UK Championship,Ranking,2026,2026-11-30,7,2469,125,6,5,6,0
