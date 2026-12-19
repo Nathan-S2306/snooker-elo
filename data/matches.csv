@@ -50484,3 +50484,7 @@ match_id,event_id,event_name,event_type,season,date,round,p1,p2,s1,s2,frames_to_
 10591871,2756,Scottish Open,Ranking,2026,2026-12-17,9,16,237,3,4,4,0
 10591872,2756,Scottish Open,Ranking,2026,2026-12-17,9,905,202,4,2,4,0
 10591873,2756,Scottish Open,Ranking,2026,2026-12-17,9,81,2469,0,4,4,0
+10592119,2756,Scottish Open,Ranking,2026,2026-12-18,13,906,39,6,4,6,0
+10592120,2756,Scottish Open,Ranking,2026,2026-12-18,13,1,1257,4,6,6,0
+10592121,2756,Scottish Open,Ranking,2026,2026-12-18,13,1982,237,4,6,6,0
+10592122,2756,Scottish Open,Ranking,2026,2026-12-18,13,905,2469,3,6,6,0
